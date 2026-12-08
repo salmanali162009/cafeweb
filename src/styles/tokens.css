@@ -1,0 +1,40 @@
+/* ==========================================================================
+   COALYARD — Industrial-Luxury Design System Tokens
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --coal-black: #151515;
+  --coal-deep: #0e0e0e;
+  --charcoal: #222222;
+  --charcoal-elevated: #2a2927;
+  --warm-copper: #b77a4a;
+  --copper-hover: #c98c5c;
+  --bronze: #8c6549;
+  --warm-ivory: #f3efe7;
+  --ivory-soft: rgba(243, 239, 231, 0.78);
+  --muted-grey: #a5a29d;
+
+  /* Hairlines & Surfaces */
+  --border-subtle: rgba(243, 239, 231, 0.11);
+  --border-strong: rgba(243, 239, 231, 0.22);
+  --border-copper: rgba(183, 122, 74, 0.42);
+  --surface-glass: rgba(21, 21, 21, 0.84);
+
+  /* Typography Stacks */
+  --font-display: 'Barlow Condensed', 'Oswald', 'Arial Narrow', sans-serif;
+  --font-editorial: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout Rhythm & Fluid Spacing */
+  --container-max: 1380px;
+  --gutter: clamp(1.25rem, 3.5vw, 3.5rem);
+  --section-py: clamp(5rem, 9vw, 9.5rem);
+
+  /* Motion Timing */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-industrial: cubic-bezier(0.16, 1, 0.3, 1);
+
+  color-scheme: dark;
+}
